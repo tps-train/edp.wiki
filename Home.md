@@ -1,3 +1,3 @@
 Welcome to the edp wiki!
 
-* [Database review](Database-review).
+* [Database review](wiki/Dabatase-review).
