@@ -178,7 +178,7 @@ app.get('/users/:id', (request,response) => {
 });
 ```
 I want to get user by their name:
-```
+
 ```
 app.get('/users/:name', (request,response) => {
    res.send("Some output "+req.params.name)
