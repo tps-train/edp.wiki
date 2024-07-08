@@ -206,3 +206,5 @@ CAP allows us to identify what type of Database will suit the data's need;
   - Python or JavaScript are most common
   - You might end up coding in something completely different
     - Logstash = it has it's own transformation language (it is an ETL) DSL = Domain Specific Language
+
+Data workflow systems normally make use of the Directed Acyclic Graph or DAG for short.
