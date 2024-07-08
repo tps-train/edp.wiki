@@ -1,5 +1,7 @@
 # What is Snowflake
 
+**This page is only required for the 4th assessment, Data Science and Snowflake**
+
 Cloud provisioned data warehouse/lake, which follows similarities to RDBMS.
 
 Like Databricks, but a different storage and querying mechanism.
