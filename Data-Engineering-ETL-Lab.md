@@ -29,3 +29,11 @@ Think about data cleansing.
 What about purging data after a number of days or weeks?
 - MapReduce data beyond a certain time period
 - How do you link this with existing mapReduced data?
+
+# Using other data sources
+
+Maybe you'd like to extract data from different sources and types and build a data product from that data.
+
+Here is a list of free data sources around the world;
+
+https://shellshockuk.com/the-best-free-data-sources-for-content/
