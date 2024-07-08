@@ -183,3 +183,22 @@ CAP allows us to identify what type of Database will suit the data's need;
 - C = Consistency
 - A = Availability
 - P = Partition (performance)
+
+## What is a Data Engineer
+
+- Look for data sources of relevance
+  - Your client needs extra data beyond what you have in your organization
+  - Data to compliment your own data - e.g. geographic financial data to determine likelihood of monthly payments
+- ETL
+  - Extract Transform and Load pipelines
+  - Taking the data from differing data sources - performing some wrangling/munging, code transformation, filtering - loading into customer ready data sources (e.g. from JSON to Parquet)
+- Providing data products
+  - example is CDDB
+    - Crawl internet and other sources for artist information and tracks, etc
+    - Provide a database and interface
+    - Provide API for application developers to use the data source
+    - Provide billing model
+- You will need to code
+  - Python or JavaScript are most common
+  - You might end up coding in something completely different
+    - Logstash = it has it's own transformation language (it is an ETL) DSL = Domain Specific Language
