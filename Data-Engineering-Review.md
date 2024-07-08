@@ -151,3 +151,30 @@ What about ensuring that I only get the modules that are required by my script, 
   ```
 
 # Data Engineering
+
+4 parts of Hadoop Ecosystem - Tools that can make use of Hadoop
+- PIG
+- Apache Spark
+- Sqoop
+- Hive
+- Flume
+
+Components of Hadoop
+- MapReduce
+  - Optimize and compress data
+  - Data Engineering role tool
+- Yarn
+  - Processing model of the Hadoop system
+  - Yet another resource negotiator
+- HDFS
+  - The distributed file system hadoop uses to store the data
+
+Hadoop partitions data - another name for partitioning = Sharding.
+
+What are the 3 Vs of Big Data?
+- Velocity
+  - Speed of change/delivery of data
+- Volume
+  - Capacity of the data being stored
+- Variety
+  - Different types of storage - RDBMS (table/row), Columnar store, Document stores, ....
