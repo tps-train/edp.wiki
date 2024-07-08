@@ -192,6 +192,10 @@ CAP allows us to identify what type of Database will suit the data's need;
 - ETL
   - Extract Transform and Load pipelines
   - Taking the data from differing data sources - performing some wrangling/munging, code transformation, filtering - loading into customer ready data sources (e.g. from JSON to Parquet)
+  - Transformation may include normalizing and repairing data;
+    - Find missing values
+    - Remove duplicates
+    - Eliminate outliers
 - Providing data products
   - example is CDDB
     - Crawl internet and other sources for artist information and tracks, etc
