@@ -1,5 +1,57 @@
 # Python
 
+## Environments
+
+How does Jupyter notebook or Google Colab work with Python, and why would you want to use these instead of Python on the command line?
+- It allows running code by block
+- Other than just running Python code it can also allow me to write documentation in markdown
+  - I can write documentation as well as being able to run code to present information to people live, we can also include visualizations and narrative text.
+
+What is meant by REPL in Python terms, when we are talking about the interpreter?
+READ, EVAL, PRINT, LOOP
+- This is the fact we can type Pyhon on the command line and write code interactively.
+
+## Variables
+
+What characters are allowed in variable names?
+- numbers, letters and underscores
+
+Can I start my variable name with a digit?
+- NO
+
+How can I pretty write a long number, e.g. 2,345,343 in Python?
+- 2_345_343
+
+## Data types
+
+Does Python have data types in the sense of Java or C such as int or bool or float when declaring your variables? No
+Do I have to declare the type of a variable to use it? No
+
+So when do data types matter in Python?
+- When concatenating variables of a different type, e.g. a string to an integer would cause the exception TypeError.
+```
+a="Hello"
+b=42
+c = a+b # this would generate a TypeError
+c = a+str(b) # is ok
+```
+This is known as context conversion.
+
+What are the types in Python?
+- Numeric types (primitive)
+  - bool, int, float, complex
+- Sequence types
+  - str, bytes, list, tuple
+  - Initialize str as   name = ""
+  - Initialize bytes as data = b""
+  - Lists as  mylist = []
+  - Tuple as  mythrees = ()
+- Mapping types
+  - dict, set, frozenset
+  - Brackets of use
+    - Initialize with  dict = {}
+    - Set would be initialized with ()
+
 ## Functions
 
 2 types of parameters that we can specify when passing inputs into functions?
@@ -34,6 +86,25 @@ def add2nums(a,b=42):
 ```
 If you have a default the input parameter can be skipped to use the default, e.g.  x=add2nums(13),  or  x=add2nums(a=13)
 
+What do we call an anonymous function in Python?
+**lambda** function.
+
+```
+mylist = lambda x: x+x, (1,2,3,4,5)
+```
+
+We can also assign a function definition to a variable, using lambdas.
+
+If I place a lambda function inside a list, what operation do we call this?
+```
+mynewlist = [ lambda x: x+x, (1,2,3,4,5) ]
+```
+- List comprehension
+```
+mylist = [ i*i for i in range(100) ]
+```
+
+
 ## Libraries - Modules.
 
 Module contain - Functions, variables (constants), classes.
@@ -53,5 +124,30 @@ What ways can we import modules;
   - What issues might occur if we import in this manner?
     - Naming conflict. I might already have a function called bob() in my script and _moduleName_ might also have a bob() function.
 
+If a module does not import in my code, what do I need to do to make it available to me?
+e.g. I've done **import pandas**, but it reports back that pandas is not installed.
+- We need to use **pip install** _moduleName_, e.g.  **pip install pandas**
+
+How do I control what modules I've installed using pip?
+- pip freeze
+  - Allows me to list all modules that have been installed
+- pip freeze > requirements.txt
+  - This allows us to save our modules and versions into a file for others to install using **pip install -r requirements.txt**
+
+What about ensuring that I only get the modules that are required by my script, how do I create an environment that ignores the operating system Python libraries/modules?
+- How do I set up a virtual environment?
+  ```
+  python -m venv NameOfYourEnvironment
+  ```
+- To use the environment on Windows:
+  ```
+  NameOfYourEnvironment/Script/activate
+  ```
+- To use on Linux
+  ```
+  . NameOfYourEnvironment/bin/activate
+  # or
+  source NameOfYourEnvironment/bin/activate
+  ```
 
 # Data Engineering
