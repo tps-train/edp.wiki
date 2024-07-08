@@ -178,3 +178,8 @@ What are the 3 Vs of Big Data?
   - Capacity of the data being stored
 - Variety
   - Different types of storage - RDBMS (table/row), Columnar store, Document stores, ....
+
+CAP allows us to identify what type of Database will suit the data's need;
+- C = Consistency
+- A = Availability
+- P = Partition (performance)
