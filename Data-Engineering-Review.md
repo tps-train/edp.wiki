@@ -1,5 +1,7 @@
 # Python
 
+**Only this page is required for the 3rd assessment**
+
 ## Environments
 
 How does Jupyter notebook or Google Colab work with Python, and why would you want to use these instead of Python on the command line?
