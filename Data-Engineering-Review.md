@@ -2,6 +2,10 @@
 
 **Only this page is required for the 3rd assessment**
 
+## Quick intro to the absolute basics of Python
+
+https://bytesofintelligence.co.uk/learn-python-in-15-minutes/
+
 ## Environments
 
 How does Jupyter notebook or Google Colab work with Python, and why would you want to use these instead of Python on the command line?
