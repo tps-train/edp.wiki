@@ -140,6 +140,8 @@ How do I control what modules I've installed using pip?
 - pip freeze > requirements.txt
   - This allows us to save our modules and versions into a file for others to install using **pip install -r requirements.txt**
 
+In some data science and financial institutions, Anaconda is another distribution of Python and has it's own **anaconda** package manager.
+
 What about ensuring that I only get the modules that are required by my script, how do I create an environment that ignores the operating system Python libraries/modules?
 - How do I set up a virtual environment?
   ```
